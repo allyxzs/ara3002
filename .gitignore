@@ -1,0 +1,15 @@
+# ARA 3002 — Imaginary Cartographer (local-first static page; nothing to build)
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+coverage/
+dist/
+# Personal dream-atlas exports must never be committed
+*.dream-export.json
+dream-atlas*.json
